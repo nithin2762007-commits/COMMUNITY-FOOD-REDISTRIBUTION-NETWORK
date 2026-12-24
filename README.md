@@ -59,4 +59,4 @@ Then open `http://localhost:8000` in your browser.
 
 ## Admin Login
 
-Register normally on the website using **`nithin2762007@gmail.com`**, your phone number, and your chosen password. Supabase automatically grants **Admin** role to that email and reveals the **Admin Panel** tab in the navbar.
+Register normally on the website using ** <admin gmail> **, your phone number, and your chosen password. Supabase automatically grants **Admin** role to that email and reveals the **Admin Panel** tab in the navbar.
